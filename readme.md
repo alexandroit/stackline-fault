@@ -10,7 +10,7 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/fault/)** | **[npm](https://www.npmjs.com/package/@stackline/fault)** | **[Issues](https://github.com/alexandroit/stackline-fault/issues)** | **[Repository](https://github.com/alexandroit/stackline-fault)**
 
-**Current package version:** `1.0.2`
+**Current package version:** `1.0.3`
 
 ---
 
@@ -22,7 +22,7 @@
 
 | Item | Value |
 | :--- | :--- |
-| Package | `@stackline/fault@1.0.2` |
+| Package | `@stackline/fault@1.0.3` |
 | API target | `fault@2.0.1` |
 | Supported Node.js | `See supported framework requirements` |
 | License | `MIT` |
